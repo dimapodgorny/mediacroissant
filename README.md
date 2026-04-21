@@ -1,4 +1,2 @@
-# MediaCroissant ]}
-<big>Media player built in Python</big>
-
-## Install
+## mediacroissant
+idk what to write here lol
