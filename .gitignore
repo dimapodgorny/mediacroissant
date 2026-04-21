@@ -1,0 +1,13 @@
+## MediaCroissant
+config.json
+media/
+
+## IDE
+.idea/*
+
+## Venv
+.venv/
+
+## Python
+*.pyc
+__pycache__/
